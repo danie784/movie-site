@@ -6,6 +6,7 @@ body {
     line-height: 1,6;
 }
 h1{
+    font-family: "Secular One",Arial, Helvetica, sans-serif;
     color: #099e29;
     font-size: 36px;
 }
@@ -20,6 +21,7 @@ nav a {
 nav {color: #555555;}
 
 .movie h2 {
+    font-family: "Secular One",Arial, Helvetica, sans-serif;
     color: #099e29;
     font-size:  24px;
 }
@@ -50,6 +52,7 @@ nav a.active {
 }
 
 .movie a:hover {color: yellow;}
+
 
 .movie {
     background-color: #202020;
